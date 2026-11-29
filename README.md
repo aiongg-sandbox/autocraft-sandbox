@@ -1,6 +1,6 @@
 # autocraft-sandbox
 Test repo for an AutoCraft GitHub App
 
-## Check
+## Testing
 
 Run `./check.sh`. It passes when greet.txt contains the word `hello`.
