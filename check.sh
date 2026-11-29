@@ -1,3 +1,3 @@
 #!/bin/sh
-# The test suite of the sandbox: passes when greet.txt says hello and the README documents the check.
-grep -q hello greet.txt && grep -q "^## Check$" README.md
+# The test suite of the sandbox: passes when greet.txt says hello, no line of it starts with "hi", and the README documents the check.
+grep -q hello greet.txt && ! grep -q "^hi" greet.txt && grep -q "^## Check$" README.md
