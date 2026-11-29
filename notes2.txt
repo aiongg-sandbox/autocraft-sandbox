@@ -1,0 +1,2 @@
+Notes for the sandbox.
+See README.md for how to run the check.
