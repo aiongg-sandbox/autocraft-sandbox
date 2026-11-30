@@ -9,3 +9,4 @@ Run `./check.sh`. It passes when greet.txt contains the word `hello`.
 
 Run `./check.sh` to check the repository. It passes when greet.txt contains the word `hello` and this README has a `## Check` section.
 Report a failing check in an issue.
+Run it before you push.
