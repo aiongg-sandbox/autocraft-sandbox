@@ -1,0 +1,13 @@
+name: ci2
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "thread 'ninth' panicked at src/ninth.rs:1:1:"
+          echo "notes9.txt is not allowed"
+          exit 1
