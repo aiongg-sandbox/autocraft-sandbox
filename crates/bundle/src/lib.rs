@@ -63,6 +63,10 @@ pub fn unpack(root: &Path, text: &str) -> io::Result<Vec<PathBuf>> {
     let mut written = Vec::new();
     let mut seen = HashSet::new();
     for e in parse(text) {
+        // An entry with no lines is a placeholder in hand-written bundles; it writes nothing.
+        if e.body.is_empty() {
+            continue;
+        }
         let named = |err: io::Error| io::Error::new(err.kind(), format!("{}: {err}", e.path));
         let p = target(root, &e.path).map_err(named)?;
         if !seen.insert(p.clone()) {
