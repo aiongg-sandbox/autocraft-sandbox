@@ -1,0 +1,11 @@
+name: extra
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  extra:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "thread 'extra' panicked at src/extra.rs:1:1:"
+          exit 1
